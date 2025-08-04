@@ -1,0 +1,5 @@
+com\example\entities\User.class
+com\example\services\UserService.class
+com\example\DemoApplication.class
+com\example\repositories\UserRepository.class
+com\example\controllers\UserController.class
